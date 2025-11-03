@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MART GROOVES | หน้าหลัก</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 14px;
+            height: 90px;
+            padding: 10px 24px;
+            background: linear-gradient(90deg, rgba(56, 122, 59, 0.1), rgba(255, 183, 77, 0.08));
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .logo-box img {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        .brand-text h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            color: var(--green-deep);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .brand-text small {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        .product-form h2 {
+            color: #2e7d32;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .product-form>p {
+            color: #666;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="gridcontainer">
+        <header class="item-H item header" role="banner">
+            <div class="logo-box">
+                <img src="Image/Logo.png" alt="MART GROOVES Logo">
+            </div>
+            <div class="brand-text">
+                <h1>MART GROOVES</h1>
+                <small>Fresh • Easy • Affordable</small>
+            </div>
+        </header>
+
+        <nav class="item-L">
+            <h3 style="color:#2e7d32; margin-bottom: 15px;">เมนู</h3>
+            <ul>
+                <li class="active"><a href="index.html">🏠 หน้าหลัก</a></li>
+                <li><a href="register.html">📧 สมัครสมาชิก</a></li>
+            </ul>
+            <hr style="border: none; border-top: 2px solid #e0e0e0; margin: 20px 0;">
+            <h3 style="color:#2e7d32; margin-bottom: 10px;">เวลาทำการ</h3>
+            <p style="color: #666; font-size: 14px;">ทุกวัน 07:00 - 21:00</p>
+        </nav>
+
+        <main class="item-M">
+            <form action="https://httpbin.org/post" method="post" class="product-form">
+                <h2 style="color: #2e7d32; font-size: 2rem; margin-bottom: 10px;">สินค้าของเรา</h2>
+                <p style="font-size: 15px; color: #666; margin-bottom: 25px;">ของสด ของใช้คัดพิเศษ พร้อมส่งถึงบ้านคุณ
+                </p>
+
+                <div class="products">
+                    <div class="product">
+                        <img src="Image/rice.jpg" alt="ข้าวหอมมะลิ">
+                        <p class="product-name">ข้าวหอมมะลิ</p>
+                        <p class="product-price">฿110.00</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="ข้าวหอมมะลิ" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/eggs.jpeg" alt="ไข่ไก่">
+                        <p class="product-name">ไข่ไก่เบอร์ 2</p>
+                        <p class="product-price">฿90.00</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="ไข่ไก่" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/milk.jpg" alt="นมสด">
+                        <p class="product-name">นมสด</p>
+                        <p class="product-price">฿49.50</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="นมสด" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/oil.jpg" alt="น้ำมันพืช">
+                        <p class="product-name">น้ำมันพืช</p>
+                        <p class="product-price">฿50.00</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="น้ำมันพืช" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/cabbage.jpeg" alt="ผักกาดขาว">
+                        <p class="product-name">ผักกาดขาว</p>
+                        <p class="product-price">฿13.50</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="ผักกาดขาว" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/envyapple.webp" alt="แอปเปิ้ล">
+                        <p class="product-name">เอนวี่ แอปเปิ้ล (แพ็ค 4 ลูก)</p>
+                        <p class="product-price">฿145.00</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="แอปเปิ้ล" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/soap.jpg" alt="สบู่">
+                        <p class="product-name">สบู่ก้อน</p>
+                        <p class="product-price">฿23.00</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="สบู่" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/toothpaste.jpg" alt="ยาสีฟัน">
+                        <p class="product-name">ยาสีฟัน</p>
+                        <p class="product-price">฿35.00</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="ยาสีฟัน" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/water.jpg" alt="น้ำดื่ม">
+                        <p class="product-name">น้ำดื่ม (1.5 X 6 ขวด)</p>
+                        <p class="product-price">฿55.00</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="น้ำดื่ม" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/tissuepaper.jpg" alt="ทิชชู่">
+                        <p class="product-name">กระดาษทิชชู่ (แพ็ค 6 ม้วน)</p>
+                        <p class="product-price">฿88.00</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="ทิชชู" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/chip.png" alt="ขนม">
+                        <p class="product-name">ขนมมันกรั่งทอดกรอบ</p>
+                        <p class="product-price">฿20.00</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="ขนม" min="0" value="0">
+                    </div>
+
+                    <div class="product">
+                        <img src="Image/instant coffee.png" alt="กาแฟ">
+                        <p class="product-name">กาแฟสำเร็จรูป 120 ก.</p>
+                        <p class="product-price">฿95.00</p>
+                        <label style="font-size: 12px;">จำนวน:</label>
+                        <input type="number" name="กาแฟ" min="0" value="0">
+                    </div>
+                </div>
+
+                <button type="submit">🛒 สั่งซื้อสินค้า</button>
+            </form>
+        </main>
+
+        <footer class="item-F">
+            <address>
+                <strong>MART GROOVES Co., Ltd.</strong><br>
+                501 ถนนตลาดสด แขวงบางชัน เขตคลองสามวา กรุงเทพมหานคร 10510<br>
+                โทร. <a href="tel:021115555" style="color: #2e7d32; text-decoration: none;">02-111-5555</a>
+            </address>
+        </footer>
+    </div>
+</body>
+
+</html>
